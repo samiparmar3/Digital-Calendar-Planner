@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Digital Calendar Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>📅 Digital Calendar Planner</h1>
+
+    <div class="top-section">
+
+      <div class="calendar-box">
+
+        <div class="month-header">
+          <button id="prevBtn">❮</button>
+          <h2 id="monthYear"></h2>
+          <button id="nextBtn">❯</button>
+        </div>
+
+        <div class="days">
+          <div>Sun</div>
+          <div>Mon</div>
+          <div>Tue</div>
+          <div>Wed</div>
+          <div>Thu</div>
+          <div>Fri</div>
+          <div>Sat</div>
+        </div>
+
+        <div class="dates" id="calendarDates"></div>
+
+      </div>
+
+      <div class="event-box">
+
+        <h2>Add Event</h2>
+
+        <input type="date" id="eventDate">
+
+        <input 
+          type="text" 
+          id="eventText" 
+          placeholder="Enter event..."
+        >
+
+        <button id="addEventBtn">Add Event</button>
+
+      </div>
+
+    </div>
+
+    <div class="upcoming-events">
+
+      <h2>📌 Upcoming Events</h2>
+
+      <ul id="eventList"></ul>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
